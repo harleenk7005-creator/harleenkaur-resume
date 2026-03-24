@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - Harleen Kaur</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid #444;
+            padding-bottom: 10px;
+        }
+        h1 { margin-bottom: 5px; text-transform: uppercase; }
+        .contact-info { font-size: 0.9em; }
+        section { margin-top: 20px; }
+        h2 { 
+            font-size: 1.2em; 
+            border-bottom: 1px solid #eee; 
+            color: #2c3e50; 
+            text-transform: uppercase;
+        }
+        .item { margin-bottom: 15px; }
+        .item-title { font-weight: bold; }
+        .date { float: right; font-style: italic; color: #666; }
+        ul { padding-left: 20px; }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .clear { clear: both; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Harleen Kaur</h1> [cite: 1]
+        <div class="contact-info">
+            Chandigarh [cite: 4] | +91 7037937005 [cite: 2] | KAURHARLEEN@GMAIL.COM [cite: 3] <br>
+            <a href="https://www.linkedin.com/in/harleen-kaur-499518366">LinkedIn Profile</a> [cite: 5, 6]
+        </div>
+    </header>
+
+    <section>
+        <h2>Objectives</h2> [cite: 7]
+        <p>
+            Driven B.Com undergraduate with strong leadership exposure, seeking opportunities to apply business, communication skills and strategic thinking in dynamic organisations. [cite: 10] 
+            Committed to continuous learning, impact driven work and contributing to growth in domestic and international business environments. [cite: 11, 12]
+        </p>
+    </section>
+
+    <section>
+        <h2>Education</h2> [cite: 8]
+        <div class="item">
+            <span class="date">2024 - 2027</span> [cite: 15]
+            <div class="item-title">MCM DAV College for Women, Chandigarh</div> [cite: 13]
+            <div>Bachelor of Commerce (B.Com) - Second Year</div> [cite: 13, 14]
+        </div>
+        <div class="item">
+            <span class="date">2023 - 2024</span> [cite: 18]
+            <div class="item-title">The Gurukul Foundation School, Kashipur</div> [cite: 16]
+            <div>Higher Secondary School Education CBSE (Commerce) - 95%</div> [cite: 16, 17]
+        </div>
+        <div class="item">
+            <span class="date">2021 - 2022</span> [cite: 21]
+            <div class="item-title">High School (Xth Standard CBSE)</div> [cite: 19]
+            <div>Marks: 93%</div> [cite: 20]
+        </div>
+    </section>
+
+    <section>
+        <h2>Experience</h2> [cite: 55]
+        <div class="item">
+            <span class="date">January 2026 - Present</span> [cite: 57]
+            <div class="item-title">Digital Marketing Intern</div> [cite: 56]
+            <div>Qualy5 Business Solution (6 Months)</div> [cite: 56]
+        </div>
+    </section>
+
+    <section>
+        <h2>Skills</h2> [cite: 9]
+        <div class="skills-grid">
+            <div>
+                <strong>Marketing & Research:</strong> [cite: 22]
+                <ul>
+                    <li>Social Media Marketing & Canva</li> [cite: 22, 23]
+                    <li>Market Research & Consumer Insights</li> [cite: 24]
+                    <li>Data Collection & Analysis</li> [cite: 26]
+                </ul>
+            </div>
+            <div>
+                <strong>Business & Academic:</strong> [cite: 28]
+                <ul>
+                    <li>Accounting Concepts</li> [cite: 29]
+                    <li>International Trade Basics</li> [cite: 32]
+                    <li>MS Excel (Beginner) & Word</li> [cite: 33]
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Leadership & Achievements</h2> [cite: 46, 47]
+        <ul>
+            <li>Core member of Viksit Bharat Community at college.</li> [cite: 52]
+            <li>Attended leadership training by M.R. Pai Foundation.</li> [cite: 48, 53]
+            <li>Participated in Student Body Elections for Vice President.</li> [cite: 54]
+            <li>Managed business operations for food stalls (Oct 2024 & 2025).</li> [cite: 54]
+        </ul>
+    </section>
+
+    <section>
+        <h2>Certifications</h2> [cite: 45]
+        <ul>
+            <li>Social Media Marketing: HP (Nov 2025)</li> [cite: 49, 51]
+            <li>Leadership Training: Forum of Free Enterprise (Aug 2024)</li> [cite: 48, 50]
+        </ul>
+    </section>
+
+    <section>
+        <h2>Languages</h2> [cite: 43]
+        <p>English, Hindi, Punjabi</p> [cite: 44]
+    </section>
+
+</body>
+</html>
